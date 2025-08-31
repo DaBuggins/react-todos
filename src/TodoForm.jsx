@@ -29,7 +29,7 @@ export default function TodoForm({ addTodo }) {
       <form onSubmit={handleSubmit}>
         <TextField
           id="outlined-basic"
-          label="Add Todo"
+          label="Add Task"
           variant="filled"
           onChange={handleChange}
           value={text}

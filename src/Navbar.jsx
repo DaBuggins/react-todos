@@ -3,7 +3,7 @@ import Box from "@mui/material/Box";
 import Toolbar from "@mui/material/Toolbar";
 import Typography from "@mui/material/Typography";
 import IconButton from "@mui/material/IconButton";
-import MenuIcon from "@mui/icons-material/Menu";
+import AssignmentTwoToneIcon from '@mui/icons-material/AssignmentTwoTone';
 
 export default function Navbar() {
   return (
@@ -18,7 +18,7 @@ export default function Navbar() {
             sx={{ mr: 2 }}
           ></IconButton>
           <Typography variant="h6" component="div" sx={{ flexGrow: 1 }}>
-            Taskr
+            <AssignmentTwoToneIcon/>Taskr
           </Typography>
         </Toolbar>
       </AppBar>

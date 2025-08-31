@@ -8,9 +8,9 @@ import { createTheme, ThemeProvider } from "@mui/material/styles";
 const theme = createTheme({
   palette: {
     primary: {
-      light: "#85cf8bff",
-      main: "#14cc23ff",
-      dark: "#086c10ff",
+      light: "#b9f3f6ff",
+      main: "#31bac1ff",
+      dark: "#114144ff",
       contrastText: "white",
     },
   },

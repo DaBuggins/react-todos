@@ -4,6 +4,7 @@ import TodoItem from "./TodoItem";
 import TodoForm from "./TodoForm";
 import { Box } from "@mui/material";
 import Typography from "@mui/material/Typography";
+import AssignmentTwoToneIcon from "@mui/icons-material/AssignmentTwoTone";
 
 const getIntialData = () => {
   const data = JSON.parse(localStorage.getItem("todos"));
@@ -55,6 +56,7 @@ export default function TodoList() {
       }}
     >
       <Typography variant="h3" component="h1" sx={{ flexGrow: 1 }}>
+        <AssignmentTwoToneIcon />
         Taskr
       </Typography>
       <List sx={{ width: "100%", maxWidth: 360, bgcolor: "background.paper" }}>
